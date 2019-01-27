@@ -3,7 +3,7 @@ The compilation requires a compiler [g ++](https://gcc.gnu.org) managing [C++11]
 To build from sources you must do the following:
 
     sudo apt update
-    sudo apt install build-e pkg-config cmake
+    sudo apt install build-essential pkg-config cmake
     git clone https://github.com/epsilonrt/libmodbuspp.git
     cd libmodbuspp
     mkdir cmake-build-Release
