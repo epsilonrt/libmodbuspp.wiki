@@ -36,7 +36,7 @@ then install them:
 
 To generate documentation in HTML format and Man pages, you must install the pre-requisites:
 
-     sudo apt-get install doxygen doxygen-latex doxygen-doc doxygen-gui graphviz
+     sudo apt install doxygen doxygen-latex doxygen-doc doxygen-gui graphviz
 
 then built the doc:
 
