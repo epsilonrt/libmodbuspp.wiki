@@ -38,6 +38,12 @@ To generate documentation in HTML format and Man pages, you must install the pre
 
      sudo apt install doxygen doxygen-latex doxygen-doc doxygen-gui graphviz
 
+To correctly display the C ++ code in the documentation, it is better to install [marked](https://github.com/markedjs/marked) which depends on nodejs:
+
+     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+     sudo apt-get install -y nodejs
+     sudo npm install -g marked
+
 then built the doc:
 
      cd cmake-build-Release
