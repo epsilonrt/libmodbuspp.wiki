@@ -4,6 +4,7 @@ To build from sources you must do the following:
 
     wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
+    sudo apt update
     sudo apt install build-essential pkg-config cmake libmodbus-dev
     git clone https://github.com/epsilonrt/libmodbuspp.git
     cd libmodbuspp
