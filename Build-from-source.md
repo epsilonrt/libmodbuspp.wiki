@@ -42,9 +42,12 @@ To generate documentation in HTML format and Man pages, you must install the pre
 
 To correctly display the C ++ code in the documentation, it is better to install [marked](https://github.com/markedjs/marked) which depends on nodejs:
 
-     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
-     sudo apt-get install -y nodejs
+     sudo apt install npm
      sudo npm install -g marked
+
+If you do not have nodejs 8.x minimum, you will need to add the necessary repository beforehand :
+
+     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 
 then built the doc:
 
