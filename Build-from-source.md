@@ -6,7 +6,7 @@ To build from sources you must do the following:
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
     sudo apt update
     sudo apt install build-essential pkg-config cmake libmodbus-dev
-    git clone https://github.com/epsilonrt/libmodbuspp.git
+    git clone --recurse-submodules https://github.com/epsilonrt/libmodbuspp.git
     cd libmodbuspp
     mkdir cmake-build-Release
     cd cmake-build-Release
