@@ -8,6 +8,8 @@ To build from sources you must do the following:
     sudo apt install build-essential pkg-config cmake libmodbus-dev
     git clone --recurse-submodules https://github.com/epsilonrt/libmodbuspp.git
     cd libmodbuspp
+    git submodule init
+    git submodule update
     mkdir cmake-build-Release
     cd cmake-build-Release
     cmake ..
