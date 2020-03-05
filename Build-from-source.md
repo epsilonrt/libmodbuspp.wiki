@@ -9,7 +9,7 @@ If you are on a Debian (Armbian, Raspbian ...), you can use my repository to ins
     sudo apt update
     sudo apt install build-essential pkg-config cmake libmodbusepsi-dev
 
-otherwise, you will have to compile and install  (or _libmodbus at your choice) from source.
+otherwise, you will have to compile and install  [libmodbusepsi](https://github.com/epsilonrt/libmodbus/tree/libmodbusepsi-3.1.6) (or [libmodbus](https://github.com/epsilonrt/libmodbus/tree/master) at your convenience) from source.
 
 Then you can clone and compile libmodbuspp :
 
