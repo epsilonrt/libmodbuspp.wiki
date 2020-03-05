@@ -1,11 +1,18 @@
 The compilation requires a compiler [g ++](https://gcc.gnu.org) managing [C++11](https://en.wikipedia.org/wiki/C%2B%2B11), the compilation has been made with gcc version 6.3.0 20170516. This compiler is usually installed with a complete tool chain on Linux systems.
 
-To build from sources you must do the following:
+To build from sources you must do the following. 
+
+If you are on a Debian (Armbian, Raspbian ...), you can use my repository to install [libmodbusepsi](https://github.com/epsilonrt/libmodbus/tree/libmodbusepsi-3.1.6) (or [libmodbus](https://github.com/epsilonrt/libmodbus/tree/master) at your convenience) :
 
     wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
     sudo apt update
-    sudo apt install build-essential pkg-config cmake libmodbus-dev
+    sudo apt install build-essential pkg-config cmake libmodbusepsi-dev
+
+otherwise, you will have to compile and install  (or _libmodbus at your choice) from source.
+
+Then you can clone and compile libmodbuspp :
+
     git clone --recurse-submodules https://github.com/epsilonrt/libmodbuspp.git
     cd libmodbuspp
     git submodule init
