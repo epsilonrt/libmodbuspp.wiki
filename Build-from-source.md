@@ -7,7 +7,7 @@ If you are on a Debian (Armbian, Raspbian ...), you can use my repository to ins
     wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
     sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
     sudo apt update
-    sudo apt install build-essential pkg-config cmake libmodbusepsi-dev
+    sudo apt install build-essential pkg-config cmake libunittest++-dev libmodbusepsi-dev
 
 otherwise, you will have to compile and install  [libmodbusepsi](https://github.com/epsilonrt/libmodbus/tree/libmodbusepsi-3.1.6) (or [libmodbus](https://github.com/epsilonrt/libmodbus/tree/master) at your convenience) from source.
 
