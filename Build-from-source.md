@@ -4,8 +4,8 @@ To build from sources you must do the following.
 
 If you are on a Debian (Armbian, Raspbian ...), you can use my repository to install [libmodbusepsi](https://github.com/epsilonrt/libmodbus/tree/libmodbusepsi-3.1.6) (or [libmodbus](https://github.com/epsilonrt/libmodbus/tree/master) at your convenience) :
 
-    wget -O- http://www.piduino.org/piduino-key.asc | sudo apt-key add -
-    sudo add-apt-repository 'deb http://apt.piduino.org stretch piduino'
+    wget -O- http://www.piduino.org/piduino-key.asc | sudo gpg --dearmor --yes --output /usr/share/keyrings/piduino-archive-keyring.gpg
+    echo "deb [signed-by=/usr/share/keyrings/piduino-archive-keyring.gpg] http://apt.piduino.org $(lsb_release -c -s) piduino" | sudo tee /etc/apt/sources.list.d/piduino.list
     sudo apt update
     sudo apt install build-essential pkg-config cmake libunittest++-dev libmodbusepsi-dev
 
